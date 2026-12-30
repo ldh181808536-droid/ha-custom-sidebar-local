@@ -1,0 +1,102 @@
+{
+  "title": "我的家",
+  "sidebar_editable": false,
+  "order": [
+    {
+      "new_item": true,
+      "item": "家庭常用",
+      "section_header": true,
+      "order": 10
+    },
+    {
+      "item": "/ke-ting",
+      "match": "href",
+      "exact": true,
+      "order": 20
+    },
+    {
+      "item": "/map",
+      "match": "href",
+      "exact": true,
+      "order": 30
+    },
+    {
+      "new_item": true,
+      "item": "能源与出行",
+      "section_header": true,
+      "order": 40
+    },
+    {
+      "item": "/zhida-charger",
+      "match": "href",
+      "exact": true,
+      "order": 50
+    },
+    {
+      "item": "/electricity-bill",
+      "match": "href",
+      "exact": true,
+      "order": 60
+    },
+    {
+      "item": "/chengdu-gas",
+      "match": "href",
+      "exact": true,
+      "order": 70
+    },
+    {
+      "new_item": true,
+      "item": "服务器与运维",
+      "section_header": true,
+      "order": 80
+    },
+    {
+      "item": "/home-lab",
+      "match": "href",
+      "exact": true,
+      "order": 90
+    },
+    {
+      "item": "/lovelace",
+      "match": "href",
+      "exact": true,
+      "hide": true
+    },
+    {
+      "item": "/media-browser",
+      "match": "href",
+      "exact": true,
+      "hide": true
+    },
+    {
+      "item": "/logbook",
+      "match": "href",
+      "exact": true,
+      "hide": true
+    },
+    {
+      "item": "/history",
+      "match": "href",
+      "exact": true,
+      "hide": true
+    },
+    {
+      "item": "/energy",
+      "match": "href",
+      "exact": true,
+      "hide": true
+    },
+    {
+      "item": "/browser-mod",
+      "match": "href",
+      "exact": true,
+      "hide": true
+    },
+    {
+      "item": "/todo",
+      "match": "href",
+      "exact": true,
+      "hide": true
+    }
+  ]
+}
