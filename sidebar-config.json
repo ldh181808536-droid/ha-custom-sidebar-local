@@ -57,6 +57,24 @@
       "order": 90
     },
     {
+      "new_item": true,
+      "item": "记录与工具",
+      "section_header": true,
+      "order": 100
+    },
+    {
+      "item": "/history",
+      "match": "href",
+      "exact": true,
+      "order": 110
+    },
+    {
+      "item": "/logbook",
+      "match": "href",
+      "exact": true,
+      "order": 120
+    },
+    {
       "item": "/lovelace",
       "match": "href",
       "exact": true,
@@ -64,18 +82,6 @@
     },
     {
       "item": "/media-browser",
-      "match": "href",
-      "exact": true,
-      "hide": true
-    },
-    {
-      "item": "/logbook",
-      "match": "href",
-      "exact": true,
-      "hide": true
-    },
-    {
-      "item": "/history",
       "match": "href",
       "exact": true,
       "hide": true
